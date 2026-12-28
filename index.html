@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Faraz Dental Care, নাঙ্গলকোট | দাঁতের চিকিৎসা ও সেবা</title>
+<meta name="claude:search" content="Faraz Dental Care নাঙ্গলকোটের দাঁতের ক্লিনিক। দাঁত পরিষ্কার, রুট ক্যানেল, ব্রেস, দাঁত তোলা, ফিলিং, ক্রাউন ও ব্রিজ, ডেনচার ও দাঁতের নানা সেবা। ডাক্তারদের সময়সূচি ও যোগাযোগের তথ্য।">
+<style>
+  :root {
+    --navy: #0b3d4f;
+    --teal: #0f7b7b;
+    --teal-2: #14a3a0;
+    --gold: #e0a526;
+    --bg: #f5faf9;
+    --surface: #ffffff;
+    --text: #17302f;
+    --muted: #5a6f6e;
+    --soft: #e6f4f3;
+    --border: #d5e8e6;
+    --shadow: 0 10px 30px rgba(11, 61, 79, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0c1718;
+      --surface: #132425;
+      --text: #e4f1f0;
+      --muted: #9bb6b4;
+      --soft: #1a3132;
+      --border: #24403f;
+      --shadow: none;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0c1718;
+    --surface: #132425;
+    --text: #e4f1f0;
+    --muted: #9bb6b4;
+    --soft: #1a3132;
+    --border: #24403f;
+    --shadow: none;
+  }
+  * { box-sizing: border-box; }
+  :root {
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans Bengali", "Hind Siliguri", "Segoe UI", system-ui, sans-serif;
+    line-height: 1.65;
+    padding-bottom: 84px;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
+
+  /* Top bar */
+  .topbar {
+    position: sticky;
+    top: env(safe-area-inset-top, 0px);
+    z-index: 20;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px; gap: 12px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; }
+  .logo {
+    width: 38px; height: 38px; border-radius: 12px;
+    background: linear-gradient(135deg, var(--teal), var(--navy));
+    display: grid; place-items: center; color: #fff; font-size: 1.2rem;
+  }
+  .brand small { display: block; font-weight: 500; color: var(--muted); font-size: 0.78rem; }
+  .nav { display: flex; gap: 18px; font-size: 0.95rem; }
+  .nav a { text-decoration: none; color: var(--muted); }
+  .nav a:hover { color: var(--teal); }
+  .cta-top {
+    background: var(--teal); color: #fff !important; padding: 9px 16px;
+    border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 0.92rem;
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 85% 20%, rgba(224,165,38,0.22), transparent 40%),
+      linear-gradient(135deg, var(--navy) 0%, var(--teal) 60%, var(--teal-2) 100%);
+    color: #fff;
+    padding: 64px 0 76px;
+  }
+  .hero::after {
+    content: ""; position: absolute; right: -120px; bottom: -160px;
+    width: 420px; height: 420px; border-radius: 50%;
+    border: 60px solid rgba(255,255,255,0.06);
+  }
+  .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: center; position: relative; z-index: 1; }
+  .badge {
+    display: inline-block; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.25);
+    padding: 6px 14px; border-radius: 999px; font-size: 0.88rem; margin-bottom: 18px;
+  }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; margin: 0 0 14px; }
+  .hero h1 span { color: var(--gold); }
+  .hero p { font-size: 1.05rem; opacity: 0.92; margin: 0 0 26px; max-width: 520px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 13px 22px; border-radius: 12px; font-weight: 600; text-decoration: none;
+    font-size: 0.98rem; border: 1px solid transparent; transition: transform .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-ghost { background: rgba(255,255,255,0.1); color: #fff; border-color: rgba(255,255,255,0.35); }
+  .hero-card {
+    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 20px; padding: 24px; backdrop-filter: blur(6px);
+  }
+  .hero-card h3 { margin: 0 0 12px; font-size: 1.05rem; }
+  .hero-card ul { list-style: none; padding: 0; margin: 0; }
+  .hero-card li { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.15); display: flex; gap: 12px; }
+  .hero-card li:last-child { border-bottom: none; }
+  .hero-card li b { display: block; font-weight: 600; }
+  .hero-card li span { font-size: 0.92rem; opacity: 0.9; }
+  .ico { font-size: 1.3rem; width: 28px; text-align: center; flex-shrink: 0; }
+
+  /* Sections */
+  section.block { padding: 64px 0 0; }
+  .head { text-align: center; margin-bottom: 30px; }
+  .eyebrow { color: var(--teal); font-weight: 600; font-size: 0.9rem; letter-spacing: 0.3px; }
+  .head h2 { margin: 6px 0 8px; font-size: clamp(1.5rem, 3.4vw, 2.1rem); color: var(--navy); }
+  .head p { color: var(--muted); margin: 0 auto; max-width: 560px; }
+  :root[data-theme="dark"] .head h2, .head h2 { color: var(--text); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .head h2 { color: var(--text); } }
+
+  .grid { display: grid; gap: 18px; }
+  .services { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+    padding: 22px; box-shadow: var(--shadow);
+  }
+  .service .circle {
+    width: 52px; height: 52px; border-radius: 16px; background: var(--soft);
+    display: grid; place-items: center; font-size: 1.6rem; margin-bottom: 14px;
+  }
+  .card h3 { margin: 0 0 6px; font-size: 1.08rem; color: var(--text); }
+  .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+  .doctors { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .doc-top { display: flex; gap: 14px; align-items: center; margin-bottom: 14px; }
+  .avatar {
+    width: 58px; height: 58px; border-radius: 50%; flex-shrink: 0;
+    background: linear-gradient(135deg, var(--teal), var(--navy));
+    color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 1.1rem;
+  }
+  .doc-top h3 { margin: 0; font-size: 1.05rem; }
+  .degree { margin: 2px 0 0; color: var(--muted); font-size: 0.88rem; }
+  .meta { border-top: 1px dashed var(--border); padding-top: 12px; margin-top: 12px; font-size: 0.93rem; }
+  .meta div { display: flex; gap: 10px; margin: 6px 0; }
+  .meta b { color: var(--teal); min-width: 74px; font-weight: 600; }
+  .serial {
+    margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: linear-gradient(90deg, var(--soft), transparent); border-radius: 12px; padding: 12px 14px;
+    font-size: 0.9rem; color: var(--muted);
+  }
+  .serial strong { color: var(--navy); font-size: 1.05rem; letter-spacing: 0.3px; }
+  :root[data-theme="dark"] .serial strong { color: var(--text); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .serial strong { color: var(--text); } }
+  .note { text-align: center; color: var(--muted); font-size: 0.92rem; margin-top: 18px; }
+
+  /* Contact */
+  .contact { grid-template-columns: 1fr 1fr; align-items: stretch; }
+  .contact .card h3 { font-size: 1.15rem; }
+  .info-row { display: flex; gap: 12px; margin: 12px 0; }
+  .info-row .ico { width: 36px; height: 36px; border-radius: 10px; background: var(--soft); display: grid; place-items: center; font-size: 1.1rem; }
+  .info-row small { display: block; color: var(--muted); font-size: 0.82rem; }
+  .info-row b { font-weight: 600; }
+  .map-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .map-btns .btn { flex: 1 1 140px; padding: 11px 14px; font-size: 0.93rem; }
+  .btn-teal { background: var(--teal); color: #fff; }
+  .btn-line { background: transparent; color: var(--teal); border-color: var(--teal); }
+  .btn-whats { background: #25d366; color: #fff; }
+
+  /* Mobile bottom bar */
+  .mobile-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    display: none; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: var(--surface); border-top: 1px solid var(--border);
+  }
+  .mobile-bar .btn { flex: 1; padding: 12px; font-size: 0.95rem; }
+
+  footer {
+    margin-top: 64px; background: var(--navy); color: #d8e7e6; padding: 30px 0 calc(30px + env(safe-area-inset-bottom, 0px));
+    text-align: center; font-size: 0.92rem;
+  }
+  footer b { color: #fff; font-size: 1.05rem; }
+
+  @media (max-width: 860px) {
+    .hero-grid, .contact { grid-template-columns: 1fr; }
+    .nav { display: none; }
+  }
+  @media (max-width: 560px) {
+    .mobile-bar { display: flex; }
+    .cta-top { display: none; }
+    .hero { padding: 44px 0 56px; }
+    .wrap { padding: 0 14px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#home">
+      <span class="logo">🦷</span>
+      <span>Faraz Dental Care<small>নাঙ্গলকোট</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#services">সেবাসমূহ</a>
+      <a href="#doctors">ডাক্তার ও সময়সূচি</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+    <a class="cta-top" href="tel:+8801711046763">📞 কল করুন</a>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">✨ নাঙ্গলকোটে আধুনিক দাঁতের চিকিৎসা</span>
+      <h1>আপনার হাসির <span>যত্নে</span> আমরা আছি</h1>
+      <p>দাঁত পরিষ্কার থেকে রুট ক্যানেল, ব্রেস ও ইমপ্ল্যান্ট পর্যন্ত, সব ধরনের দাঁতের সেবা এক জায়গায়। অভিজ্ঞ ডাক্তারদের কাছে নিশ্চিন্তে চিকিৎসা নিন।</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="tel:+8801711046763">📞 ফোনে সময় নিন</a>
+        <a class="btn btn-ghost" href="#doctors">ডাক্তারদের সময়সূচি</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>এক নজরে</h3>
+      <ul>
+        <li><span class="ico">🕘</span><div><b>খোলার সময়</b><span>সকাল ৯:০০ থেকে</span></div></li>
+        <li><span class="ico">📍</span><div><b>ঠিকানা</b><span>আঁখি লাইব্রেরী ২য় তলা, ইসলামী ব্যাংকের সামনে, নাঙ্গলকোট</span></div></li>
+        <li><span class="ico">📞</span><div><b>সিরিয়াল ও যোগাযোগ</b><span>01711-046763</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">আমাদের সেবা</div>
+      <h2>দাঁতের সব সমস্যার সমাধান</h2>
+      <p>প্রতিটি চিকিৎসা নিরাপদ পরিবেশে, আধুনিক যন্ত্রপাতির সাহায্যে করা হয়।</p>
+    </div>
+    <div class="grid services">
+      <div class="card service"><div class="circle">🪥</div><h3>দাঁত পরিষ্কার</h3><p>দাঁতের পাথর ও ময়লা পরিষ্কার এবং পলিশিং</p></div>
+      <div class="card service"><div class="circle">🦷</div><h3>রুট ক্যানেল</h3><p>আধুনিক মেশিনে ব্যথাযুক্ত দাঁত সংরক্ষণের চিকিৎসা</p></div>
+      <div class="card service"><div class="circle">😁</div><h3>ব্রেস</h3><p>বাঁকা দাঁত সোজা করার চিকিৎসা</p></div>
+      <div class="card service"><div class="circle">🛠️</div><h3>দাঁত তোলা</h3><p>প্রয়োজনে নিরাপদে ও সহজে দাঁত তোলা</p></div>
+      <div class="card service"><div class="circle">✨</div><h3>দাঁত ভরাট (ফিলিং)</h3><p>ক্ষয়ে যাওয়া দাঁতের যত্ন ও রঙ মিলিয়ে ফিলিং</p></div>
+      <div class="card service"><div class="circle">👑</div><h3>ক্যাপ, ক্রাউন ও ব্রিজ</h3><p>ভাঙা ও ফাঁকা দাঁতের স্থায়ী সমাধান</p></div>
+      <div class="card service"><div class="circle">🦿</div><h3>ডেনচার ও দাঁত বাঁধানো</h3><p>পূর্ণাঙ্গ ও আংশিক কৃত্রিম দাঁত</p></div>
+      <div class="card service"><div class="circle">🔩</div><h3>ইমপ্ল্যান্ট</h3><p>হারানো দাঁতের স্থায়ী ও প্রাকৃতিক বিকল্প</p></div>
+      <div class="card service"><div class="circle">💎</div><h3>দাঁত সাদা করা</h3><p>হোয়াইটেনিং ও দাঁতের উজ্জ্বলতা ফিরিয়ে আনা</p></div>
+      <div class="card service"><div class="circle">🩺</div><h3>মাড়ির চিকিৎসা</h3><p>মাড়ির প্রদাহ ও রক্তপাতের চিকিৎসা</p></div>
+      <div class="card service"><div class="circle">🧒</div><h3>শিশুদের দাঁতের যত্ন</h3><p>শিশুদের নিয়মিত পরীক্ষা ও সহজ চিকিৎসা</p></div>
+      <div class="card service"><div class="circle">📷</div><h3>দাঁতের এক্স-রে</h3><p>সঠিক রোগ নির্ণয়ের জন্য এক্স-রে</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="doctors">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">আমাদের ডাক্তার</div>
+      <h2>ডাক্তারদের সময়সূচি</h2>
+      <p>সিরিয়ালের জন্য সরাসরি 01711-046763 নম্বরে কল বা হোয়াটসঅ্যাপ করুন।</p>
+    </div>
+    <div class="grid doctors">
+      <article class="card">
+        <div class="doc-top">
+          <div class="avatar">আই</div>
+          <div>
+            <h3>ডাঃ মোঃ আব্দুল্লাহ আল ইমরান</h3>
+            <p class="degree">বিডিএস, পিজিটি (Conservative Dentistry)</p>
+          </div>
+        </div>
+        <div class="meta">
+          <div><b>বসার সময়</b><span>প্রতি বৃহস্পতিবার সকাল ১০:০০ থেকে সন্ধ্যা ৬:০০ পর্যন্ত</span></div>
+          <div><b>চেম্বার</b><span>আঁখি লাইব্রেরী ২য় তলা, নাঙ্গলকোট</span></div>
+        </div>
+        <div class="serial"><span>সিরিয়ালের জন্য</span><strong>01711-046763</strong></div>
+      </article>
+
+      <article class="card">
+        <div class="doc-top">
+          <div class="avatar">বি</div>
+          <div>
+            <h3>ডেন্টিস্ট বিজয় সরকার</h3>
+            <p class="degree">বি.এসসি ইন ডেন্টিস্ট্রি (CMU), ডি.ডি.টি (ঢাকা), সি.পি.আর (বারডেম), এম.টি (ডেন্টাল)</p>
+          </div>
+        </div>
+        <div class="meta">
+          <div><b>বসার সময়</b><span>ফোনে জেনে নিন</span></div>
+          <div><b>চেম্বার</b><span>আঁখি লাইব্রেরী ২য় তলা, নাঙ্গলকোট</span></div>
+        </div>
+        <div class="serial"><span>সিরিয়ালের জন্য</span><strong>01711-046763</strong></div>
+      </article>
+
+      <article class="card">
+        <div class="doc-top">
+          <div class="avatar">জা</div>
+          <div>
+            <h3>মো: জাকারিয়া</h3>
+            <p class="degree">ডিপ্লোমা ডেন্টিস্ট</p>
+          </div>
+        </div>
+        <div class="meta">
+          <div><b>বসার সময়</b><span>ফোনে জেনে নিন</span></div>
+          <div><b>চেম্বার</b><span>আঁখি লাইব্রেরী ২য় তলা, নাঙ্গলকোট</span></div>
+        </div>
+        <div class="serial"><span>সিরিয়ালের জন্য</span><strong>01711-046763</strong></div>
+      </article>
+    </div>
+    <p class="note">ডাক্তারদের সময় পরিবর্তন হতে পারে, তাই সাক্ষাতের আগে ফোনে নিশ্চিত হয়ে নিন।</p>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="wrap grid contact">
+    <div class="card">
+      <h3>যোগাযোগ করুন</h3>
+      <div class="info-row"><span class="ico">📞</span><div><small>সিরিয়াল ও তথ্যের জন্য</small><b>+880 1711-046763</b></div></div>
+      <div class="info-row"><span class="ico">📍</span><div><small>ঠিকানা</small><b>আঁখি লাইব্রেরী ২য় তলা, ইসলামী ব্যাংকের সামনে, নাঙ্গলকোট, কুমিল্লা</b></div></div>
+      <div class="info-row"><span class="ico">🕘</span><div><small>খোলার সময়</small><b>সকাল ৯:০০ থেকে</b></div></div>
+      <div class="map-btns">
+        <a class="btn btn-teal" href="tel:+8801711046763">📞 কল করুন</a>
+        <a class="btn btn-whats" href="https://wa.me/8801711046763" target="_blank" rel="noopener">💬 হোয়াটসঅ্যাপ</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/place/Faraz+Dental+Care,+Nangolkut,+Faraz+Dental+Care,+Nangalkot+3580/@23.1668125,91.1989375,15z/data=!4m6!3m5!1s0x37549d006c2c5aaf:0x3846bb6d076cbd71!8m2!3d23.1668125!4d91.1989375!16s%2Fg%2F11y90trnvm" target="_blank" rel="noopener">🗺️ গুগল ম্যাপ</a>
+      </div>
+    </div>
+    <div class="card" style="padding:0;overflow:hidden;min-height:260px;display:grid;place-items:center;background:linear-gradient(135deg,var(--soft),var(--surface));">
+      <div style="text-align:center;padding:30px;">
+        <div style="font-size:3.2rem;">🦷</div>
+        <h3 style="margin:10px 0 4px;">আপনার হাসি, আমাদের দায়িত্ব</h3>
+        <p>নিয়মিত চেকআপ করুন, দাঁতের সমস্যা বড় হওয়ার আগেই চিকিৎসা নিন।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <b>Faraz Dental Care</b><br>
+  আঁখি লাইব্রেরী ২য় তলা, ইসলামী ব্যাংকের সামনে, নাঙ্গলকোট, কুমিল্লা<br>
+  © Faraz Dental Care
+</footer>
+
+<nav class="mobile-bar">
+  <a class="btn btn-teal" href="tel:+8801711046763">📞 কল</a>
+  <a class="btn btn-whats" href="https://wa.me/8801711046763" target="_blank" rel="noopener">💬 হোয়াটসঅ্যাপ</a>
+</nav>
+
+</body>
+</html>
