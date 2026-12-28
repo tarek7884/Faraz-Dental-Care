@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tarek7884.github.io/Faraz-Dental-Care/sitemap.xml
